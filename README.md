@@ -6,34 +6,33 @@ I turn raw data into clear, actionable insights and build web apps and AI-powere
 
 ## ☕ Currently Focused On
 
-Learning Java, with the aim of becoming a Java developer. [Java practice](REPO_LINK_EXERCISES)
+Learning Java, with the aim of becoming a Java developer.
 
 ## 🚀 Featured Projects
 
-### [Health and Welfare Analysis](REPO_LINK_HEALTH)
+### [Health and Welfare Analysis](https://github.com/PiyaKapoor6/Health-and-Welfare-Analysis)
 An interactive dashboard with eight modules that studies health indicators and healthcare disparities across Indian states, with a detailed look at Punjab, rural-urban comparisons and disease trends.
-`Python` `Pandas` `NumPy` `Plotly` `Streamlit` `Scikit-learn` · [Live demo](LIVE_LINK_HEALTH)
+`Python` `Pandas` `NumPy` `Plotly` `Streamlit` `Scikit-learn` · [Live demo](https://health-and-welfare-analysis.streamlit.app/)
 
-### [AutoPilotX](REPO_LINK_AUTOPILOTX)
+### [AutoPilotX](https://github.com/PiyaKapoor6/AutoPilotX)
 An AI-powered assistant for email management and automation workflows, using Gemini and MCP.
-`Next.js` `TypeScript` `Tailwind CSS` `Gemini Live API` `MCP` · [Live demo](LIVE_LINK_AUTOPILOTX)
+`Next.js` `TypeScript` `Tailwind CSS` `Gemini Live API` `MCP` · [Live demo](https://auto-pilot-x.vercel.app/)
 
-### [SafeTrip 360](REPO_LINK_SAFETRIP)
+### [SafeTrip 360](https://github.com/PiyaKapoor6/SafeTrip360)
 A travel planning app that presents travel information, safety insights and AI-assisted recommendations.
-`Next.js` `TypeScript` `Tailwind CSS` `Gemini API` · [Live demo](LIVE_LINK_SAFETRIP)
+`Next.js` `TypeScript` `Tailwind CSS` `Gemini API` · [Live demo](https://safe-trip360.vercel.app)
 
 ## 📚 Practice and Coursework
 
-[Training exercises](REPO_LINK_EXERCISES): Python data analysis tasks, plus Java and C++ programs.
+Training exercises: Python data analysis tasks, plus Java and C++ programs.
 
 ## 🛠️ Skills
 
 | Area | Tools |
 |---|---|
-| Languages | Python, J2SE, C++, C |
+| Languages | Python, Java, C++, C |
 | Data analysis | NumPy, Pandas, EDA, statistical analysis |
 | Visualization | Plotly, Matplotlib, Streamlit |
-| Web Interface | Streamlit |
 | Machine learning | Scikit-learn, regression, predictive analysis, model evaluation |
 | Web development | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
 | APIs and integration | REST APIs, OAuth, Gemini API, MCP |
@@ -43,7 +42,7 @@ A travel planning app that presents travel information, safety insights and AI-a
 ## 🎓 Training
 
 **Summer Industrial Training, Data Analysis Using Python** · Lally Infosys (June to August 2026)
-45 days of practical work in data preprocessing, EDA, visualization and introductory machine learning. [Certificate](CERTIFICATE_LINK)
+45 days of practical work in data preprocessing, EDA, visualization and introductory machine learning. [Certificate](https://drive.google.com/file/d/1WrqcZqeITnBVzrcgHtWixWBiGKOmKWnv/view?usp=sharing)
 
 ## 🏆 Beyond Code
 
@@ -53,4 +52,4 @@ A travel planning app that presents travel information, safety insights and AI-a
 
 ## 📫 Connect
 
-[LinkedIn](LINKEDIN_LINK) · [Email](mailto:kapoorpiyao6@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/piya-kapoor) · [Email](mailto:kapoorpiyao6@gmail.com)
