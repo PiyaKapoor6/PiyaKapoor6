@@ -2,6 +2,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piya-kapoor)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kapoorpiyao6@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=PiyaKapoor6&label=Profile%20Views&color=2ea44f&style=for-the-badge)
+
 **Computer Science Engineering undergraduate | Python, data analysis and AI automation**
 
 I turn raw data into clear, actionable insights and build web apps and AI-powered tools. I'm pursuing a B.Tech in CSE at DAV Institute of Engineering and Technology, Jalandhar (expected 2028).
